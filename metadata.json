@@ -1,0 +1,6 @@
+{
+  "name": "Mohonto Agency - Turnkey AI Operating System",
+  "description": "Turnkey AI Business Operating System for local businesses by Mohonto Agency. Features 24/7 AI Voice Receptionist, Speed-to-Lead automation, interactive Pitch Deck, ROI calculator, and revenue audit engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
